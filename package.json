@@ -41,6 +41,8 @@
     "oxfmt": "^0.27.0",
     "oxlint": "~1.42.0",
     "typescript": "~5.9.3",
+    "unplugin-auto-import": "^21.0.0",
+    "unplugin-vue-components": "^31.0.0",
     "vite": "beta",
     "vite-plugin-vue-devtools": "^8.0.5",
     "vitest": "^4.0.18",
